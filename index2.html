@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="p-3">
+    <h1 class="text-center mt-5 text-3xl font-bold text-emerald-500">
+      Book Management System
+    </h1>
+
+    <p id="status" class="text-center font-semibold text-blue-500 my-3"></p>
+
+    <form id="book-form">
+      <input
+        class="block border border-slate-500 rounded-md p-2 mx-auto"
+        type="text"
+        id="book"
+        placeholder="Add a book"
+      />
+
+      <button
+        id="add-book"
+        class="bg-teal-200 text-white rounded-lg px-3 py-2 my-3 mx-auto block cursor-pointer"
+        type="submit"
+      >
+        Add Book
+      </button>
+    </form>
+
+    <div class="bg-slate-300 w-[40%] mx-auto my-5 p-3">
+      <p class="text-2xl text-center">Books</p>
+      <ul id="book-list"></ul>
+    </div>
+  </body>
+  <script src="app2.js"></script>
+</html>
